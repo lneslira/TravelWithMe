@@ -1,0 +1,214 @@
+    :root{
+        --bg-renk:#93a3c1;
+        --nav-footer-renk:#001233;
+    }
+    body{    
+        display: flex;
+        flex-direction: column;
+        background:#93a3c1;
+        color:var(--bg-renk);
+        /*background:linear-gradient(#4a4e69,#22223b,rgb(40, 13, 13));*/
+    }
+
+    .h1-i{
+        color: #1f3663;
+        font-style: italic;
+    }
+    .p-i{
+        color: #344667 !important;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+    }
+    p{
+        color: black;       
+    }
+
+    .navbar-ozel{
+        background:var(--nav-footer-renk);
+        padding: 1rem 0;/*1 rem 16 padding*/
+    }
+    .dropdown-menu{
+        background:var(--bg-renk);  
+    }
+    .dropdown-item{
+        color: white;
+    }
+  
+    .dropdown-item:hover{
+            background:var(--nav-footer-renk);
+        color:white;
+    }
+    .dropdown-item.active{
+        background:var(--nav-footer-renk);
+        color:white;
+    }
+    .nav-link{
+        color:rgb(255, 255, 255);
+        margin:0px 10px;
+        font-weight: 50;
+        transition: all 0.3s ease-in-out;
+    }
+    
+    .nav-link:hover{
+        color:#8c6ca1;
+        transform: translateY(-2px);
+    }
+    .con{
+        margin: 20px;
+        justify-content: center;
+        margin: auto;
+    }
+    .carousel-inner{
+        display: flex;
+        height: 43vh;
+    }
+
+    .d-block{
+    width: 100%;
+    height: 45vh;
+    }
+    .carousel-img{
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+    display: block;
+    }
+    .carousel-caption{
+    background: rgba(0,0,0,.45);
+    padding: 20px 30px;
+    border-radius: 15px;
+    bottom: 12%;
+    }
+
+    .carousel-caption h2{
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: white;
+    }
+
+    .carousel-caption a{
+    color: white;
+    font-size: 1.1rem;
+    border-bottom: 2px solid white;
+    text-decoration: none;
+    }
+
+    .custom-indicators{
+    gap: 10px;
+    bottom: 18px;
+    margin-bottom: 10px;
+    }
+
+    .custom-indicators button{
+    width: 28px;
+    height: 4px;
+    background-color: rgba(255,255,255,0.4);
+    border-radius: 10px;
+    border: none;
+    transition: all 5.0s ease;
+    }
+
+
+    .custom-indicators .active{
+    width: 42px;
+    background-color: #fff;
+    }
+
+
+    .custom-indicators button:hover{
+    background-color: rgba(255,255,255,0.8);
+    }
+
+
+    .carousel-fade .carousel-item{
+    transition: opacity 0.5s ease-in-out;
+    } 
+
+
+    a{
+        text-decoration: none;
+        color:white;
+    }
+    .withus{
+        background:white;
+        margin: 20px;
+        margin-top: 30px;
+        text-align: center;
+        color:black;
+        border-radius: 10px;
+        padding: 10%;    
+    } 
+    .card-ana{
+        background:var(--nav-footer-renk);
+    }   
+    .card{
+        background:var(--nav-footer-renk);
+    }
+    .card-galeri{
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 20px;
+        background-color: #F4F4F4;
+        padding:10px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgb(0,0,0,1);
+        text-align: center;
+        width: 500px;
+    }
+    img{
+        width: 100%;
+        border-radius: 10px;
+    }
+    .card-container{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 10vh;
+        gap: 10vh;
+    }
+
+    .card-title{
+        color: #4e638d;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    .img-container{
+        margin-bottom: 20px;
+    }
+    .offcanvas{
+        background: var(--nav-footer-renk);
+    
+    }
+
+    .card-img-top{
+        height: 150px;
+    }
+    .card-body{
+        height: 100%;
+    }
+
+
+    .butong{
+            background-color: rgb(0, 0, 0);
+            color: white;
+            padding:10px 20px;
+            border-radius: 10px;
+            cursor:pointer;
+            border:none;
+    }
+    .butong:hover{
+        background:#8c6ca1 ;
+        transition: background-color 0.5s;
+        
+    }
+
+
+
+
+    .footer-ozel{
+        text-align: center;
+        margin-top: 100vh;
+        padding:20px ;
+        background:var(--nav-footer-renk);
+        
+    }
+
+
